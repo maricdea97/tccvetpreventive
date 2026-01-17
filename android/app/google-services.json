@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545787835701",
+    "project_id": "vetpreventive-9427b",
+    "storage_bucket": "vetpreventive-9427b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545787835701:android:888671b2cac4abda60487c",
+        "android_client_info": {
+          "package_name": "com.example.vetpreventive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuHU2uAv8WJ-Z3wEz9XQda8cpBedQpmuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
